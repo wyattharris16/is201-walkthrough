@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Utah Starter Homes | Home</title>
+  <!-- Link to the external stylesheet in the css folder -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Fixed navigation bar -->
+  <div id="navbar">
+    <a href="index.html" title="Go to the home page">Home</a>
+    <a href="neighborhoods.html" title="See Utah neighborhoods">Neighborhoods</a>
+    <a href="#checklist" title="Jump to the buyer checklist">Checklist</a>
+  </div>
+
+  <div class="box centered" id="top">
+    <img src="images/logo.svg" alt="Utah Starter Homes logo" width="100" height="100">
+    <h1>Utah Starter Homes</h1>
+    <p>Helping first-time buyers find a place to start in Utah.<br>
+    Based in Provo, serving the Wasatch Front.</p>
+  </div>
+
+  <!-- Relative/absolute positioning with z-index -->
+  <div class="hero">
+    <div class="layer-back">
+      <p>&nbsp;Back layer (z-index: 1)</p>
+    </div>
+    <div class="layer-front">
+      <p>Front layer (z-index: 2): this box overlaps the blue one.</p>
+    </div>
+  </div>
+
+  <div class="box">
+    <img class="float-left" src="images/house.svg" alt="Drawing of a small starter home" width="240" height="168">
+    <h2>Why Buy a Starter Home?</h2>
+    <p>A starter home lets you build equity instead of paying rent. In Utah, many first-time buyers start with a
+      <span class="highlight">townhome or small single-family house</span> and move up later.</p>
+    <p style="color: #a14a2f; font-style: italic;">This paragraph uses an inline style.</p>
+    <p class="underline">This paragraph uses a custom class that adds an underline.</p>
+    <div class="clear"></div>
+  </div>
+
+  <div class="box" id="checklist">
+    <h2>First-Time Buyer Checklist</h2>
+    <ol>
+      <li>Get your finances ready
+        <ul>
+          <li>Check your credit score</li>
+          <li>Save for a down payment</li>
+        </ul>
+      </li>
+      <li>Get pre-approved for a mortgage</li>
+      <li>Tour homes with an agent</li>
+      <li>Make an offer and close</li>
+    </ol>
+    <p><a href="#top" title="Back to the top of the page">Back to top</a></p>
+  </div>
+
+  <div class="box">
+    <h2>Helpful Links</h2>
+    <ul>
+      <li><a href="https://www.utahrealestate.com" title="Utah's MLS listing site">UtahRealEstate.com</a></li>
+      <li><a href="https://www.zillow.com" title="Zillow home search">Zillow</a></li>
+      <li><a href="neighborhoods.html" title="Neighborhoods page">Neighborhoods on this site</a></li>
+    </ul>
+  </div>
+
+  <div id="footer">
+    <p>&copy; 2026 Utah Starter Homes &middot; <a href="neighborhoods.html" title="Neighborhoods page">Neighborhoods</a></p>
+  </div>
+
+</body>
+</html>
